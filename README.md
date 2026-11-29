@@ -1,101 +1,66 @@
-<!-- Replace AnuragPandit-P with your exact GitHub username everywhere below -->
+•••
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Anurag Pandit</h1>
 
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=140&text=ANURAG%20PANDIT&fontColor=39ff14&fontSize=48&font=Courier%20Prime&animation=fadeIn&desc=%24%20git%20log%20--oneline&descSize=16&descAlignY=75" alt="Anurag Pandit banner" width="100%"/>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-*The window shows the weather in Mumbai, Kolkata right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.*
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-[GitHub](https://github.com/AnuragPandit-P) · [Website](https://your-portfolio-link.com)
 
-</div>
-
----
-
-## `> ABOUT`
-
-<table>
-  <tr>
-    <td width="140" align="center">
-      <img src="https://github.com/AnuragPandit-P.png" width="120" alt="Anurag Pandit"/>
-    </td>
-    <td>
-      <h3>Anurag Pandit</h3>
-      CSE undergrad @ IIIT Kalyani with a passion for programming and web development.<br/>
-      Knows <b>Python, C, C++</b>, and <b>HTML, CSS, JS…</b><br/><br/>
-      <sub><code>Mumbai, Kolkata · Organiser @Google Developer… · 9 followers</code></sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## `> STATS`
-
-<div align="center">
-
-| **213** | **7** | **36** | **40** |
-|:---:|:---:|:---:|:---:|
-| COMMITS | PULL REQS | STARS | BEST STREAK |
-
-</div>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=anurag-2007&theme=github-dark&mode=dark" alt="anurag-2007's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=anurag-2007&theme=nightowl&hide_border=true&cache_seconds=86400" alt="anurag-2007's GitHub Streak" width="49%" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnuragPandit-P&show_icons=true&theme=dark&bg_color=0d1117&title_color=39ff14&icon_color=39ff14&hide_border=true" height="150" alt="GitHub stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnuragPandit-P&theme=dark&background=0d1117&ring=39ff14&fire=39ff14&currStreakLabel=39ff14&hide_border=true" height="150" alt="Streak stats"/>
+  <img src="https://www.gitskins.com/api/section/stack?username=anurag-2007&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=anurag-2007&theme=github-dark&mode=dark" alt="Anurag Pandit's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=anurag-2007&theme=github-dark&mode=dark" alt="anurag-2007's Activity Graph" />
 </p>
 
----
 
-## `> PROJECTS`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AnuragPandit-P/AnuragPandit_Portfolio"><b>AnuragPandit_Portfolio</b></a><br/>
-      <sub>A portfolio for myself</sub><br/><br/>
-      ⭐ 3 &nbsp;·&nbsp; <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AnuragPandit-P/CliniSense-IronLegions-I"><b>CliniSense-IronLegions-I…</b></a><br/>
-      <sub>A project in progress.</sub><br/><br/>
-      ⭐ 3 &nbsp;·&nbsp; <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AnuragPandit-P/Flappy_box"><b>Flappy_box</b></a><br/>
-      <sub>A lightweight clone of the classic "Flappy Bird" concept, built from scratch with HTML5 Canvas…</sub><br/><br/>
-      ⭐ 2 &nbsp;·&nbsp; <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AnuragPandit-P/Python_NEWS_Teller"><b>Python_NEWS_Teller</b></a><br/>
-      <sub>A simple Python-based news reader that fetches the latest top headlines from Google News…</sub><br/><br/>
-      ⭐ 2 &nbsp;·&nbsp; <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-    </td>
-  </tr>
-</table>
 
----
+## 🛠️ Languages & Tools
 
-## `> TECH SHELF`
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,ts&theme=dark" alt="Languages"/>
-</p>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-## `> ACTIVITY`
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AnuragPandit-P&bg_color=0d1117&color=39ff14&line=39ff14&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-| CURRENT STREAK | BEST STREAK | THIS YEAR |
-|:---:|:---:|:---:|
-| **1 day** | **4 days** | **236** |
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
----
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=anurag-2007&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=anurag-2007&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=anurag-2007&theme=github-dark&mode=dark" />
+</picture>
+
+
 
 <div align="center">
-  <sub>Pixel Studio · made with <a href="https://gitskins.com">GitSkins</a></sub>
+  <!---->
 </div>
+
+<p align="center"><sub>Anurag Pandit · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
