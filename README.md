@@ -4,7 +4,7 @@
 
 <!-- Export the GIF below in the look you picked, commit it, then: -->
 <p align="center">
-  <img src="assets/tethered-astronaut.gif" alt="Tethered Spacewalk, animated ASCII art" width="720">
+  <img src="tethered-astronaut.gif" alt="Tethered Spacewalk, animated ASCII art" width="720">
 </p>
 
 ## 📌 About Me
