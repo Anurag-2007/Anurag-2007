@@ -1,5 +1,5 @@
 •••
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Anurag Pandit</h1>
+<h1 align="center">Hey I'm Anurag Pandit</h1>
 
 
 <!-- Export the GIF below in the look you picked, commit it, then: -->
