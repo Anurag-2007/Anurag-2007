@@ -2,7 +2,10 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Anurag Pandit</h1>
 
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<!-- Export the GIF below in the look you picked, commit it, then: -->
+<p align="center">
+  <img src="assets/tethered-astronaut.gif" alt="Tethered Spacewalk, animated ASCII art" width="720">
+</p>
 
 ## 📌 About Me
 - 💡 <em>✏️Hello there! I am Anurag, a CSE Undergrad and a Full stack dev</em>
